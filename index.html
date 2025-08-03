@@ -1,0 +1,151 @@
+<html>
+<head>
+  <title>Ecoladrillos</title>
+  <style>
+    body {
+      background-image: url('hola.png');
+      background-position: center;
+      font-family: 'Times New Roman', serif;
+    
+  
+    }
+
+    header {
+      text-align: center;
+
+    }
+
+    header p {
+      color: #000000;
+      text-shadow: 2px 0px 0px , -2px 0px 0px rgb(255, 255, 255), 0px -2px 0px rgb(255, 255, 255);
+      font-size: 40px ;
+      border-radius: 12px;
+      background-color: #cac3bb84; 
+    }
+
+    .formulario {
+      background-color: #cac3bb84; 
+      width: 555px;
+      height: 520px;
+      border-radius: 12px;
+      box-shadow: 15px 15px 15px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      margin: 6px   auto;
+      align-content: center;
+    }
+
+    .form-group, .form-row {
+      background-color: #ffe9d6;
+      margin-bottom: 10px;
+      border-radius: 14px;
+      padding: 10;
+    }
+
+    .form-row {
+      display: flex;
+      flex-direction: row; 
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .form-col {
+      margin-right: 10px;
+      flex: 1;
+      padding: 6px;
+    }
+
+    label {
+      display: block;
+      color: #4e342e; 
+      margin-bottom: 4px;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 7px;
+      border: 2px solid #d7ccc8;
+      border-radius: 8px;
+      background-color: #fdf6f0; 
+      color: #4e342e;
+      font-size: 12px;
+     
+    }
+
+    button {
+      background-color: #bf360c;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      display: block;
+      margin: 18px auto 0 auto;
+    }
+
+    button:hover {
+      background-color: #a93200;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p>Registro de Producción de Ladrillos</p>
+  </header>
+
+  <form class="formulario">
+    <div class="form-group">
+      <label for="fecha">Fecha de Producción</label>
+      <input type="date"  name="fecha" required>
+    </div>
+
+    <div class="form-group">
+      <label for="cantidad">Cantidad de Ladrillos</label>
+      <input type="number"  name="cantidad" min="1" required>
+    </div>
+
+    <div class="form-group">
+      <label for="tipo_plastico">Tipo de Plástico</label>
+      <select name="tipo_plastico" required>
+        <option value="">Seleccione</option>
+        <option value="PET">PET</option>
+        <option value="HDPE">HDPE</option>
+        <option value="Polipropileno">Polipropileno</option>
+        <option value="PVC">PVC</option>
+        <option value="LDPE">LDPE</option>
+        <option value="PS">PS</option>
+        <option value="Otro">Otro</option>
+      </select>
+    </div>
+
+   
+    <div class="form-group">
+      <label for="color">Color del Ladrillo</label>
+      <input type="text" name="color">
+    </div>
+
+    <div class="form-group">
+      <label for="responsable">Responsable</label>
+      <input type="text"  name="responsable" required>
+    </div>
+<div class="form-row">
+  <div class="form-col">
+    <label for="peso">Peso del Plástico (kg)</label>
+    <input type="number" name="peso" required>
+  </div>
+  <div class="form-col">
+    <label for="costo">Costo Aproximado ($)</label>
+    <input type="number" name="costo" required>
+  </div>
+  
+</div>
+  
+</div>
+
+    <button type="submit">Registrar</button>
+  </form>
+
+</body>
+</html>
